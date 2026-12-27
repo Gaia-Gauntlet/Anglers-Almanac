@@ -7,6 +7,7 @@ import com.hypixel.hytale.math.vector.Rotation3f;
 import com.hypixel.hytale.protocol.ChangeVelocityType;
 import com.hypixel.hytale.protocol.ItemWithAllMetadata;
 import com.hypixel.hytale.protocol.SoundCategory;
+import com.hypixel.hytale.protocol.packets.interface_.EventTitleStyle;
 import com.hypixel.hytale.protocol.packets.interface_.NotificationStyle;
 import com.hypixel.hytale.server.core.HytaleServer;
 import com.hypixel.hytale.server.core.Message;
@@ -484,6 +485,6 @@ public class CatchUtils implements ICatchManager {
     private static void showDiscoveryUI(PlayerRef ref, String fishName, String header, Color color) {
         Message fishDisplay = Message.raw(fishName).color(color);
         Message titleHeader = Message.translation(header);
-        EventTitleUtil.showEventTitleToPlayer(ref, fishDisplay, titleHeader, false, null, 2, 0.5f, 0.5f);
+        EventTitleUtil.showEventTitleToPlayer(ref, fishDisplay, titleHeader, EventTitleStyle.Default, null, 2, 0.5f, 0.5f);
     }
 }

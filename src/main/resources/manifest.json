@@ -1,36 +1,35 @@
 {
     "Group": "dev.rm20",
     "Name": "AnglersAlmanac",
-    "Version": "1.2.3-Thankmas",
+    "Version": "1.2.3-GG",
     "Description": "The Ultimate Fishing Overhaul for Orbis",
     "Authors": [
         {
             "Name": "RM20",
             "Email": "rm20killer@gmail.com",
-            "Url": "https://rm20.dev"
+            "Url": "https://www.rm20.dev"
         },
         {
-            "Name": "CapnSloth",
-            "Email": "",
-            "Url": ""
+            "Name": "CapnSloth"
+        },
+        {
+            "Name": "Lordimass",
+            "Email": "lordimass@lordimass.net",
+            "Url": "https://lordimass.net"
         }
     ],
-    "Website": "https://rm20killer.github.io/Anglers-Almanac-Doc/",
+    "Website": "https://www.curseforge.com/hytale/mods/anglers-almanac",
     "Main": "dev.rm20.anglersalmanac.AnglersAlmanac",
-    "ServerVersion": ">=0.8.0 <0.9.0",
+    "ServerVersion": "^0.8.0",
     "Dependencies": {
-        "Melodic:ThankmasNet": "*"
+        "Hytale:AssetModule": "*"
     },
     "OptionalDependencies": {
-        "Ziggfreed:MMOSkillTree": "*",
-        "dev.rm20:ThankmasVault": "*"
-    },
-    "LoadBefore": {
         
     },
     "DisabledByDefault": false,
     "IncludesAssetPack": true,
-    "SubPlugins": [
-        
-    ]
+    "UpdateChecker": {
+        "CurseForge": "1647265"
+    }
 }

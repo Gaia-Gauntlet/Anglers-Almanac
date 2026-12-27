@@ -1,15 +1,11 @@
 package dev.rm20.anglersalmanac;
 
 import com.hypixel.hytale.builtin.triggervolumes.effect.TriggerEffect;
-import com.hypixel.hytale.component.ComponentType;
 import com.hypixel.hytale.logger.HytaleLogger;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
-import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
-import com.hypixel.hytale.server.core.util.Config;
 import dev.rm20.anglersalmanac.AlmanacBook.AlmanacDatabase;
 import dev.rm20.anglersalmanac.AlmanacBook.BookPageManager;
-import dev.rm20.anglersalmanac.Components.BobberComponent;
 import dev.rm20.anglersalmanac.Config.AnglersAlmanacConfig;
 import dev.rm20.anglersalmanac.Config.MinigameConfig_TensionBar;
 import dev.rm20.anglersalmanac.Minigame.MinigameRegistry;
@@ -102,9 +98,6 @@ public class AnglersAlmanac extends JavaPlugin {
     @Override
     protected void shutdown() {
         super.shutdown();
-        if (this.database != null) {
-            this.database.close();
-        }
     }
 
 
